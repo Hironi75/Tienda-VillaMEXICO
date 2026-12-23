@@ -1,0 +1,11 @@
+project_id = "tienda-pos"
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173/?auth=recovery", "http://localhost:5173/?auth=invite", "http://localhost:4173/?auth=recovery", "http://localhost:4173/?auth=invite"]
+enable_signup = false
+minimum_password_length = 8
+
+[functions.invite]
+verify_jwt = false
